@@ -17,10 +17,13 @@ A Python script for tracking daily habits (e.g., cycling distance in `km`) using
 
 2. Install dependencies:
    ```bash
-   pip install requests python-dotenv
+   pip install -r requirements.txt
    ```
 
-3. Create a `.env` file in the project root with your chosen Pixela secret token (8–128 characters):
+3. Copy `.env.example` to `.env` and set your chosen Pixela secret token (8–128 characters):
+   ```bash
+   cp .env.example .env
+   ```
    ```env
    TOKEN=your_pixela_secret_token
    ```
